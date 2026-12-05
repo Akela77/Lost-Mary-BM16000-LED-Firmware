@@ -1,0 +1,132 @@
+     VMA      LMA     Size Align Out     In      Symbol
+ 8000000  8000000     11bc     4 .text
+ 8000000  8000000       40     4         build/HAL/main.c.o:(.vectors)
+ 8000000  8000000       40     1                 vectors
+ 8000040  8000040       1c     4         build/HAL/author_adc.c.o:(.text.HAL_GetTick)
+ 8000040  8000040        0     1                 $t
+ 8000041  8000041       1c     1                 HAL_GetTick
+ 8000054  8000054        0     1                 $d
+ 800005c  800005c       18     4         build/HAL/author_adc.c.o:(.text.HAL_InitTick)
+ 800005c  800005c        0     1                 $t
+ 800005d  800005d       18     1                 HAL_InitTick
+ 800006c  800006c        0     1                 $d
+ 8000074  8000074       20     4         build/HAL/author_adc.c.o:(.text.author_hal_init)
+ 8000074  8000074        0     1                 $t
+ 8000075  8000075       20     1                 author_hal_init
+ 8000090  8000090        0     1                 $d
+ 8000094  8000094       2c     4         build/HAL/author_adc.c.o:(.text.HAL_MspInit)
+ 8000094  8000094        0     1                 $t
+ 8000095  8000095       2c     1                 HAL_MspInit
+ 80000bc  80000bc        0     1                 $d
+ 80000c0  80000c0       2c     4         build/HAL/author_adc.c.o:(.text.HAL_ADC_MspInit)
+ 80000c0  80000c0        0     1                 $t
+ 80000c1  80000c1       2c     1                 HAL_ADC_MspInit
+ 80000e8  80000e8        0     1                 $d
+ 80000ec  80000ec      178     4         build/HAL/author_adc.c.o:(.text.author_adc_raw)
+ 80000ec  80000ec        0     1                 $t
+ 80000ed  80000ed      178     1                 author_adc_raw
+ 800024c  800024c        0     1                 $d
+ 8000264  8000264       12     4         build/HAL/divmod.S.o:(.text)
+ 8000264  8000264        0     1                 $t
+ 8000265  8000265       12     1                 __aeabi_uidivmod
+ 8000278  8000278      784     4         build/HAL/main.c.o:(.text.Reset_Handler)
+ 8000278  8000278        0     1                 $t
+ 8000279  8000279      784     1                 Reset_Handler
+ 800065c  800065c        0     1                 $d
+ 80006cc  80006cc        0     1                 $t
+ 80009d4  80009d4        0     1                 $d
+ 80009fc  80009fc       78     4         build/HAL/main.c.o:(.text.read_battery_mv)
+ 80009fc  80009fc        0     1                 $t
+ 80009fd  80009fd       78     1                 read_battery_mv
+ 8000a50  8000a50        0     1                 $d
+ 8000a74  8000a74       8c     4         build/HAL/main.c.o:(.text.battery_frame)
+ 8000a74  8000a74        0     1                 $t
+ 8000a75  8000a75       8c     1                 battery_frame
+ 8000af4  8000af4        0     1                 $d
+ 8000b00  8000b00        2     2         build/HAL/main.c.o:(.text.Default_Handler)
+ 8000b00  8000b00        0     1                 $t
+ 8000b01  8000b01        2     1                 Default_Handler
+ 8000b04  8000b04      1ec     4         build/HAL/main.c.o:(.text.pattern)
+ 8000b04  8000b04        0     1                 $t
+ 8000b05  8000b05      1ec     1                 pattern
+ 8000bd0  8000bd0        0     1                 $d
+ 8000be4  8000be4        0     1                 $t
+ 8000ce0  8000ce0        0     1                 $d
+ 8000cf0  8000cf0       1a     2         build/HAL/py32f002b_hal.c.o:(.text.HAL_Init)
+ 8000cf0  8000cf0        0     1                 $t
+ 8000cf1  8000cf1       1a     1                 HAL_Init
+ 8000d0c  8000d0c      11c     4         build/HAL/py32f002b_hal_adc.c.o:(.text.HAL_ADC_Init)
+ 8000d0c  8000d0c        0     1                 $t
+ 8000d0d  8000d0d      11c     1                 HAL_ADC_Init
+ 8000e20  8000e20        0     1                 $d
+ 8000e28  8000e28       50     4         build/HAL/py32f002b_hal_adc.c.o:(.text.HAL_ADC_Start)
+ 8000e28  8000e28        0     1                 $t
+ 8000e29  8000e29       50     1                 HAL_ADC_Start
+ 8000e74  8000e74        0     1                 $d
+ 8000e78  8000e78       5c     4         build/HAL/py32f002b_hal_adc.c.o:(.text.ADC_Enable)
+ 8000e78  8000e78        0     1                 $t
+ 8000e79  8000e79       5c     1                 ADC_Enable
+ 8000ec8  8000ec8        0     1                 $d
+ 8000ed4  8000ed4       b4     2         build/HAL/py32f002b_hal_adc.c.o:(.text.HAL_ADC_PollForConversion)
+ 8000ed4  8000ed4        0     1                 $t
+ 8000ed5  8000ed5       b4     1                 HAL_ADC_PollForConversion
+ 8000f88  8000f88        6     2         build/HAL/py32f002b_hal_adc.c.o:(.text.HAL_ADC_GetValue)
+ 8000f88  8000f88        0     1                 $t
+ 8000f89  8000f89        6     1                 HAL_ADC_GetValue
+ 8000f90  8000f90       fc     4         build/HAL/py32f002b_hal_adc.c.o:(.text.HAL_ADC_ConfigChannel)
+ 8000f90  8000f90        0     1                 $t
+ 8000f91  8000f91       fc     1                 HAL_ADC_ConfigChannel
+ 8001074  8001074        0     1                 $d
+ 800108c  800108c       72     2         build/HAL/py32f002b_hal_adc.c.o:(.text.HAL_ADC_Calibration_Start)
+ 800108c  800108c        0     1                 $t
+ 800108d  800108d       72     1                 HAL_ADC_Calibration_Start
+ 80010fe  80010fe       36     2         build/HAL/runtime.c.o:(.text.__aeabi_uidiv)
+ 80010fe  80010fe        0     1                 $t
+ 80010ff  80010ff       36     1                 __aeabi_uidiv
+ 8001134  8001134       10     2         build/HAL/runtime.c.o:(.text.__aeabi_memclr4)
+ 8001134  8001134        0     1                 $t
+ 8001135  8001135       10     1                 __aeabi_memclr4
+ 8001144  8001144       54     4         build/HAL/system_py32f002b.c.o:(.text.SystemInit)
+ 8001144  8001144        0     1                 $t
+ 8001145  8001145       54     1                 SystemInit
+ 8001180  8001180        0     1                 $d
+ 8001198  8001198        c     4         <internal>:(.text.thunk)
+ 80011a4  80011a4        6     1         build/HAL/main.c.o:(.rodata.pattern.rainbow)
+ 80011a4  80011a4        6     1                 pattern.rainbow
+ 80011aa  80011aa       12     1         build/HAL/main.c.o:(.rodata.colors)
+ 80011aa  80011aa       12     1                 colors
+ 80011bc  80011bc        0     1         . = ALIGN ( 4 )
+20000000  80011bc      344     4 .ramcode
+20000000  80011bc        0     1         ramcode_start = .
+20000000  80011bc      344     4         build/HAL/ws2812.S.o:(.ramcode)
+20000000  80011bc        0     1                 $t
+20000001  80011bd      344     1                 ws2812_frame
+20000344  8001500        0     1         . = ALIGN ( 4 )
+20000344  8001500        0     1         ramcode_end = .
+20000344  8001500        0     1 ramcode_load = LOADADDR ( .ramcode )
+20000344  8001500        4     4 .data
+20000344  8001500        0     1         . = ALIGN ( 4 )
+20000344  8001500        0     1         data_start = .
+20000344  8001500        4     4         build/HAL/system_py32f002b.c.o:(.data.SystemCoreClock)
+20000344  8001500        4     1                 SystemCoreClock
+20000348  8001504        0     1         . = ALIGN ( 4 )
+20000348  8001504        0     1         data_end = .
+20000348  8001504        0     1 data_load = LOADADDR ( .data )
+20000348 20000348       44     4 .bss
+20000348 20000348        0     1         . = ALIGN ( 4 )
+20000348 20000348        0     1         bss_start = .
+20000348 20000348        4     4         build/HAL/author_adc.c.o:(.bss.hal_poll_tick)
+20000348 20000348        4     1                 hal_poll_tick
+2000034c 2000034c       40     4         build/HAL/author_adc.c.o:(.bss.AdcHandle)
+2000034c 2000034c       40     1                 AdcHandle
+2000038c 2000038c        0     1         . = ALIGN ( 4 )
+2000038c 2000038c        0     1         bss_end = .
+2000038c 2000038c        0     1 
+       0        0       45     1 .ARM.attributes
+       0        0       45     1         build/HAL/author_adc.c.o:(.ARM.attributes)
+       0        0      5b0     4 .symtab
+       0        0      5b0     4         <internal>:(.symtab)
+       0        0       45     1 .shstrtab
+       0        0       45     1         <internal>:(.shstrtab)
+       0        0      308     1 .strtab
+       0        0      308     1         <internal>:(.strtab)

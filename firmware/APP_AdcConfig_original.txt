@@ -1,0 +1,48 @@
+static void APP_AdcConfig(void)
+{
+  ADC_ChannelConfTypeDef sConfig = {0};
+  __HAL_RCC_ADC_FORCE_RESET();
+  __HAL_RCC_ADC_RELEASE_RESET();                                                  /* Reset ADC */
+  __HAL_RCC_ADC_CLK_ENABLE();                                                     /* Enable ADC clock */
+
+  AdcHandle.Instance = ADC1;
+  if (HAL_ADCEx_Calibration_Start(&AdcHandle) != HAL_OK)                         
+  {
+    APP_ErrorHandler();
+  }
+  AdcHandle.Init.ClockPrescaler        = ADC_CLOCK_SYNC_PCLK_DIV2;                /* ADC clock no division */
+  AdcHandle.Init.Resolution            = ADC_RESOLUTION_12B;                      /* 12bit */
+  AdcHandle.Init.DataAlign             = ADC_DATAALIGN_RIGHT;                     /* Right alignment */
+  AdcHandle.Init.ScanConvMode          = ADC_SCAN_DIRECTION_FORWARD;             /* Backward */
+  AdcHandle.Init.EOCSelection          = ADC_EOC_SINGLE_CONV;                     /* End flag */
+  AdcHandle.Init.LowPowerAutoWait      = ENABLE;
+  AdcHandle.Init.ContinuousConvMode    = DISABLE;
+  AdcHandle.Init.DiscontinuousConvMode = DISABLE;
+  AdcHandle.Init.ExternalTrigConv      = ADC_SOFTWARE_START;            /* External trigger: TIM1_TRGO */
+  AdcHandle.Init.ExternalTrigConvEdge  = ADC_EXTERNALTRIGCONVEDGE_NONE;  /* Triggered by both edges */
+  
+  //AdcHandle.Init.DMAContinuousRequests = DISABLE;                                 /* No DMA */
+  AdcHandle.Init.Overrun               = ADC_OVR_DATA_OVERWRITTEN;
+  AdcHandle.Init.SamplingTimeCommon    = ADC_SAMPLETIME_41CYCLES_5;
+  if (HAL_ADC_Init(&AdcHandle) != HAL_OK)
+  {
+    APP_ErrorHandler();
+  }
+
+  sConfig.Rank         = ADC_RANK_CHANNEL_NUMBER;
+  sConfig.Channel      = ADC_CHANNEL_VREFINT;
+  
+
+
+
+
+  if (HAL_ADC_ConfigChannel(&AdcHandle, &sConfig) != HAL_OK)                      
+  {
+    APP_ErrorHandler();
+  }
+  /* Start ADC with Interrupt 
+  if (HAL_ADC_Start_IT(&AdcHandle) != HAL_OK)                                     
+  {
+    APP_ErrorHandler();
+  }*/
+}

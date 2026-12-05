@@ -1,0 +1,1 @@
+Both ARM builds linked successfully; HEX checksum, vectors, flash range and ELF load contents verified. MAP proves actual SDK HAL ADC and SystemInit linked. Host tests: 414736 effects/switch cases, 8640 charge frames, 1200 battery frames. Driver/effects/switch/lowpower/battery files byte-identical to R13. No hardware testing.

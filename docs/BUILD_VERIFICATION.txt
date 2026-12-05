@@ -1,0 +1,7 @@
+PASS 414736 cases; maximum lit pixels per family: 4 4 6 4 6 6 
+PASS 8640 charge frames
+PASS 1200 battery frames; 3000 ms nominal timing; conversion and boundary checks
+clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)
+Target: x86_64-unknown-linux-gnu
+Lost_Mary_BM16000_R14_HAL.hex: rebuilt HEX matches original byte for byte
+Lost_Mary_BM16000_R14_USB_HIGH.hex: rebuilt HEX matches original byte for byte

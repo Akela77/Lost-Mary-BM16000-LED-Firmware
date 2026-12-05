@@ -1,0 +1,132 @@
+     VMA      LMA     Size Align Out     In      Symbol
+ 8000000  8000000     11b8     4 .text
+ 8000000  8000000       40     4         build/USB_HIGH/main.c.o:(.vectors)
+ 8000000  8000000       40     1                 vectors
+ 8000040  8000040       1c     4         build/USB_HIGH/author_adc.c.o:(.text.HAL_GetTick)
+ 8000040  8000040        0     1                 $t
+ 8000041  8000041       1c     1                 HAL_GetTick
+ 8000054  8000054        0     1                 $d
+ 800005c  800005c       18     4         build/USB_HIGH/author_adc.c.o:(.text.HAL_InitTick)
+ 800005c  800005c        0     1                 $t
+ 800005d  800005d       18     1                 HAL_InitTick
+ 800006c  800006c        0     1                 $d
+ 8000074  8000074       20     4         build/USB_HIGH/author_adc.c.o:(.text.author_hal_init)
+ 8000074  8000074        0     1                 $t
+ 8000075  8000075       20     1                 author_hal_init
+ 8000090  8000090        0     1                 $d
+ 8000094  8000094       2c     4         build/USB_HIGH/author_adc.c.o:(.text.HAL_MspInit)
+ 8000094  8000094        0     1                 $t
+ 8000095  8000095       2c     1                 HAL_MspInit
+ 80000bc  80000bc        0     1                 $d
+ 80000c0  80000c0       2c     4         build/USB_HIGH/author_adc.c.o:(.text.HAL_ADC_MspInit)
+ 80000c0  80000c0        0     1                 $t
+ 80000c1  80000c1       2c     1                 HAL_ADC_MspInit
+ 80000e8  80000e8        0     1                 $d
+ 80000ec  80000ec      178     4         build/USB_HIGH/author_adc.c.o:(.text.author_adc_raw)
+ 80000ec  80000ec        0     1                 $t
+ 80000ed  80000ed      178     1                 author_adc_raw
+ 800024c  800024c        0     1                 $d
+ 8000264  8000264       12     4         build/USB_HIGH/divmod.S.o:(.text)
+ 8000264  8000264        0     1                 $t
+ 8000265  8000265       12     1                 __aeabi_uidivmod
+ 8000278  8000278      780     4         build/USB_HIGH/main.c.o:(.text.Reset_Handler)
+ 8000278  8000278        0     1                 $t
+ 8000279  8000279      780     1                 Reset_Handler
+ 8000658  8000658        0     1                 $d
+ 80006c8  80006c8        0     1                 $t
+ 80009d0  80009d0        0     1                 $d
+ 80009f8  80009f8       78     4         build/USB_HIGH/main.c.o:(.text.read_battery_mv)
+ 80009f8  80009f8        0     1                 $t
+ 80009f9  80009f9       78     1                 read_battery_mv
+ 8000a4c  8000a4c        0     1                 $d
+ 8000a70  8000a70       8c     4         build/USB_HIGH/main.c.o:(.text.battery_frame)
+ 8000a70  8000a70        0     1                 $t
+ 8000a71  8000a71       8c     1                 battery_frame
+ 8000af0  8000af0        0     1                 $d
+ 8000afc  8000afc        2     2         build/USB_HIGH/main.c.o:(.text.Default_Handler)
+ 8000afc  8000afc        0     1                 $t
+ 8000afd  8000afd        2     1                 Default_Handler
+ 8000b00  8000b00      1ec     4         build/USB_HIGH/main.c.o:(.text.pattern)
+ 8000b00  8000b00        0     1                 $t
+ 8000b01  8000b01      1ec     1                 pattern
+ 8000bcc  8000bcc        0     1                 $d
+ 8000be0  8000be0        0     1                 $t
+ 8000cdc  8000cdc        0     1                 $d
+ 8000cec  8000cec       1a     2         build/USB_HIGH/py32f002b_hal.c.o:(.text.HAL_Init)
+ 8000cec  8000cec        0     1                 $t
+ 8000ced  8000ced       1a     1                 HAL_Init
+ 8000d08  8000d08      11c     4         build/USB_HIGH/py32f002b_hal_adc.c.o:(.text.HAL_ADC_Init)
+ 8000d08  8000d08        0     1                 $t
+ 8000d09  8000d09      11c     1                 HAL_ADC_Init
+ 8000e1c  8000e1c        0     1                 $d
+ 8000e24  8000e24       50     4         build/USB_HIGH/py32f002b_hal_adc.c.o:(.text.HAL_ADC_Start)
+ 8000e24  8000e24        0     1                 $t
+ 8000e25  8000e25       50     1                 HAL_ADC_Start
+ 8000e70  8000e70        0     1                 $d
+ 8000e74  8000e74       5c     4         build/USB_HIGH/py32f002b_hal_adc.c.o:(.text.ADC_Enable)
+ 8000e74  8000e74        0     1                 $t
+ 8000e75  8000e75       5c     1                 ADC_Enable
+ 8000ec4  8000ec4        0     1                 $d
+ 8000ed0  8000ed0       b4     2         build/USB_HIGH/py32f002b_hal_adc.c.o:(.text.HAL_ADC_PollForConversion)
+ 8000ed0  8000ed0        0     1                 $t
+ 8000ed1  8000ed1       b4     1                 HAL_ADC_PollForConversion
+ 8000f84  8000f84        6     2         build/USB_HIGH/py32f002b_hal_adc.c.o:(.text.HAL_ADC_GetValue)
+ 8000f84  8000f84        0     1                 $t
+ 8000f85  8000f85        6     1                 HAL_ADC_GetValue
+ 8000f8c  8000f8c       fc     4         build/USB_HIGH/py32f002b_hal_adc.c.o:(.text.HAL_ADC_ConfigChannel)
+ 8000f8c  8000f8c        0     1                 $t
+ 8000f8d  8000f8d       fc     1                 HAL_ADC_ConfigChannel
+ 8001070  8001070        0     1                 $d
+ 8001088  8001088       72     2         build/USB_HIGH/py32f002b_hal_adc.c.o:(.text.HAL_ADC_Calibration_Start)
+ 8001088  8001088        0     1                 $t
+ 8001089  8001089       72     1                 HAL_ADC_Calibration_Start
+ 80010fa  80010fa       36     2         build/USB_HIGH/runtime.c.o:(.text.__aeabi_uidiv)
+ 80010fa  80010fa        0     1                 $t
+ 80010fb  80010fb       36     1                 __aeabi_uidiv
+ 8001130  8001130       10     2         build/USB_HIGH/runtime.c.o:(.text.__aeabi_memclr4)
+ 8001130  8001130        0     1                 $t
+ 8001131  8001131       10     1                 __aeabi_memclr4
+ 8001140  8001140       54     4         build/USB_HIGH/system_py32f002b.c.o:(.text.SystemInit)
+ 8001140  8001140        0     1                 $t
+ 8001141  8001141       54     1                 SystemInit
+ 800117c  800117c        0     1                 $d
+ 8001194  8001194        c     4         <internal>:(.text.thunk)
+ 80011a0  80011a0        6     1         build/USB_HIGH/main.c.o:(.rodata.pattern.rainbow)
+ 80011a0  80011a0        6     1                 pattern.rainbow
+ 80011a6  80011a6       12     1         build/USB_HIGH/main.c.o:(.rodata.colors)
+ 80011a6  80011a6       12     1                 colors
+ 80011b8  80011b8        0     1         . = ALIGN ( 4 )
+20000000  80011b8      344     4 .ramcode
+20000000  80011b8        0     1         ramcode_start = .
+20000000  80011b8      344     4         build/USB_HIGH/ws2812.S.o:(.ramcode)
+20000000  80011b8        0     1                 $t
+20000001  80011b9      344     1                 ws2812_frame
+20000344  80014fc        0     1         . = ALIGN ( 4 )
+20000344  80014fc        0     1         ramcode_end = .
+20000344  80014fc        0     1 ramcode_load = LOADADDR ( .ramcode )
+20000344  80014fc        4     4 .data
+20000344  80014fc        0     1         . = ALIGN ( 4 )
+20000344  80014fc        0     1         data_start = .
+20000344  80014fc        4     4         build/USB_HIGH/system_py32f002b.c.o:(.data.SystemCoreClock)
+20000344  80014fc        4     1                 SystemCoreClock
+20000348  8001500        0     1         . = ALIGN ( 4 )
+20000348  8001500        0     1         data_end = .
+20000348  8001500        0     1 data_load = LOADADDR ( .data )
+20000348 20000348       44     4 .bss
+20000348 20000348        0     1         . = ALIGN ( 4 )
+20000348 20000348        0     1         bss_start = .
+20000348 20000348        4     4         build/USB_HIGH/author_adc.c.o:(.bss.hal_poll_tick)
+20000348 20000348        4     1                 hal_poll_tick
+2000034c 2000034c       40     4         build/USB_HIGH/author_adc.c.o:(.bss.AdcHandle)
+2000034c 2000034c       40     1                 AdcHandle
+2000038c 2000038c        0     1         . = ALIGN ( 4 )
+2000038c 2000038c        0     1         bss_end = .
+2000038c 2000038c        0     1 
+       0        0       45     1 .ARM.attributes
+       0        0       45     1         build/USB_HIGH/author_adc.c.o:(.ARM.attributes)
+       0        0      5b0     4 .symtab
+       0        0      5b0     4         <internal>:(.symtab)
+       0        0       45     1 .shstrtab
+       0        0       45     1         <internal>:(.shstrtab)
+       0        0      308     1 .strtab
+       0        0      308     1         <internal>:(.strtab)
